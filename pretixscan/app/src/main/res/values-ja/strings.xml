@@ -97,11 +97,11 @@
     <string name="pref_unpaid_ask_summary">チェックインリストに保留中の注文が含まれるように設定された場合、この設定はそれらがチェックインされる前に問い合わせられるかどうかを制御します。</string>
     <string name="status_redeemed">引き換え済み</string>
     <string name="status_unpaid">未払い</string>
-    <string name="status_canceled">キャンセル済み</string>
+    <string name="status_canceled">取消し済み</string>
     <string name="status_valid">有効</string>
     <string name="status_empty">検索結果が見つかりませんでした。4文字以上入力してください。</string>
     <string name="scan_result_valid">有効なチケット</string>
-    <string name="scan_result_exit">退場記録済み</string>
+    <string name="scan_result_exit">退出を記録しました</string>
     <string name="scan_result_used">チケットは既に使用済み</string>
     <string name="scan_result_questions">情報が必要です</string>
     <string name="scan_result_invalid">無効なチケット</string>
@@ -197,4 +197,5 @@
     <string name="settings_label_success_back_to_start_timeout">チェックインに成功した後の時間</string>
     <string name="settings_summary_success_back_to_start_timeout">チェックインが成功した後、チケットスキャン画面が再び表示されるまでの遅延（ミリ秒単位）</string>
     <string name="pin_protection_and_kiosk">暗証番号による保護とキオスク・モード</string>
+    <string name="addons_label">アドオン:</string>
 </resources>
